@@ -1,9 +1,9 @@
 # Style Guide #
 
 ## Moodboards ##
+<img width="2000" height="564" alt="GAD273 2026" src="https://github.com/user-attachments/assets/c720ac62-ec9b-4a3a-9be0-77f169db19e9" />
 
 ## early concepts ##
-
 
 ## final concepts ##
 
