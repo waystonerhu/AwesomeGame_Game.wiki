@@ -13,9 +13,11 @@
 whatever it may be!
 
 ## Polycount ##
- Characters: Must not exceed 1000 polys
- Environment Assets : Must not exceed 1500
- Level Base (terain) :  Must not exceed 3000
+*  Characters: Must not exceed 1000 polys
+*  Environment Assets : Must not exceed 1500
+*  Level Base (terain) :  Must not exceed 3000
+***
+
 etc.etc.
 
 
