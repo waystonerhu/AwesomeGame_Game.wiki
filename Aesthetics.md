@@ -11,7 +11,7 @@
 
 ## Technical Art Design (tutorials, rules of creation etc.) ##
 
-#Sprite Sheet setup ###
+### Sprite Sheet setup ###
 whatever it may be!
 
 ## Polycount ##
