@@ -22,9 +22,6 @@ whatever it may be!
 
 etc.etc.
 
-
-![Emote_Concept](https://github.com/user-attachments/assets/f077cfcc-fcd3-4bcd-9fd5-f7ab10da180e)
-
 ### Modelling Tutorial ###
 
 ### Texturing Setup ###
