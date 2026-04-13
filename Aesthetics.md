@@ -32,3 +32,13 @@ etc.etc.
 ### Game art etc.etc. ###
 
 ## Pixel Setup ##
+
+## Animations ##
+
+### Rigging ###
+
+### Animation standards ###
+X frames per animation, must loop etc.
+
+
+Think about your game, what it has, make sure its clearly displayed how the thing looks, how it became and HOW it was made (tech and style consistency guidelines)
