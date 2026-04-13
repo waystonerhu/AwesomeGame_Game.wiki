@@ -25,12 +25,24 @@ blahblahblah runs like this, then this this then
 
 ## Character Mechanics ##
 
+### Character Health ###
+
 ### Character Movement ###
 
 ### Combat breakdown ###
 
-## Environment Mechanics/Breakdown ##
+## Environment Design ##
 
 ### Level Design ###
-
+early concepts, unity set up etc
 ### Puzzle Design ###
+
+## Enemy Design ##
+
+### enemy health etc.###
+
+### enemy controller ###
+
+### Individual enemy breakdown ###
+
+### etc etc etc ###
